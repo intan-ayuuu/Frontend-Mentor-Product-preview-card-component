@@ -1,0 +1,122 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: hsl(30, 38%, 92%);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+}
+.product-preview {
+    display: flex;
+    flex-direction: column;
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 10px;
+    overflow: hidden;
+    max-width: 343px;
+}
+.product-poster img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.product-poster {
+    height: 100%;
+}
+.product-content {
+    display: flex;
+    flex-direction: column;
+    padding: 24px;
+    gap: 15px;
+}
+.category {
+    font-family: 'Montserrat', sans-serif;
+    color: hsl(228, 12%, 48%);
+    letter-spacing: 5px;
+    font-size: 12px;
+    text-transform: uppercase;
+    font-weight: 500;
+}
+h1 {
+    font-family: 'Fraunces', serif;
+    color: hsl(212, 21%, 14%);
+    font-size: 32px;
+    line-height: 1;
+    font-weight: 700;
+}
+p {
+    font-family: 'Montserrat', sans-serif;
+    color: hsl(228, 12%, 48%);
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.6;
+}
+.price {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+.current-price {
+    font-family: 'Fraunces', serif;
+    color: hsl(158, 36%, 37%);
+    font-size: 32px;
+}
+.previous-price {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    color: hsl(228, 12%, 48%);
+    text-decoration: line-through;
+}
+.button-cart {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 15px;
+    background-color: hsl(158, 36%, 37%);
+    color: hsl(0, 0%, 100%);
+    border-radius: 8px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    border: none;
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+}
+.button-cart:hover {
+    background-color: hsl(158, 42%, 18%);
+}
+.button-cart:active {
+    transform: scale(0.98);
+}
+.button-cart:focus-visible {
+    outline: 3px solid hsl(158, 36%, 37%);
+    outline-offset: 2px;
+}
+@media (min-width: 600px) {
+    .product-preview {
+        flex-direction: row;
+        max-width: 600px;
+    }
+    .product-poster,
+    .product-content {
+        width: 50%;
+    }
+    .product-content {
+        padding: 32px;
+        justify-content: space-between;
+    }
+}
+.attribution {
+    font-size: 11px;
+    text-align: center;
+    margin-top: 24px;
+}
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
